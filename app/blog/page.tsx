@@ -12,6 +12,14 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: 'sol-test-day-preparation',
+    category: 'Education',
+    title: 'SOL Test Day: What to Expect and How to Prepare Your Child the Night Before',
+    excerpt: 'A practical guide for Virginia parents on what SOL test day actually looks like — computers, timing, scratch paper, accommodations — and exactly what to do the night before and morning of.',
+    date: 'November 16, 2026',
+    readTime: '6 min read',
+  },
+  {
     slug: 'sol-accommodations-iep-meeting',
     category: 'Education',
     title: 'How to Talk to Your Child\'s Teacher About SOL Accommodations',

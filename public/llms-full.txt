@@ -69,6 +69,10 @@ SolPrep's blog covers product, education, and engineering topics — how the pla
 
 ### Articles
 
+- **SOL Test Day: What to Expect and How to Prepare Your Child the Night Before** (Education, November 16, 2026)
+  A practical guide for Virginia parents on exactly what SOL test day looks like — computer-based format, 40–50 multiple-choice questions, calculator-inactive and calculator-active math sections, passage-based reading, 60–80 minute time limits — and what to do the night before and morning of.
+  URL: https://solprep.app/blog/sol-test-day-preparation
+
 - **How to Talk to Your Child's Teacher About SOL Accommodations** (Education, November 9, 2026)
   A practical guide for Virginia parents navigating IEP and 504 meetings — what VDOE-approved test-day accommodations are available, how they differ from classroom accommodations, what to request, and what to do if accommodations aren't implemented.
   URL: https://solprep.app/blog/sol-accommodations-iep-meeting
@@ -489,6 +493,22 @@ VDOE-approved SOL accommodations include: extended time (1.5× or 2×), read-alo
 For 504 meetings, the 504 coordinator can confirm which accommodations are VDOE-approved. A 504 plan is less formally structured than an IEP, so follow-through can vary by school — parents should keep a copy of the signed 504 and check in with the testing coordinator a few weeks before the spring testing window to confirm accommodations are set up in the testing system. If accommodations are not implemented on test day, parents should contact the special education or 504 coordinator in writing and can escalate to the division's director of special education or file a complaint with the Virginia Department of Education.
 
 The most effective preparation strategy is practicing at home with the same accommodations a child will use on test day — not just having them on paper. A child who has never used text-to-speech during practice shouldn't encounter it for the first time during the actual assessment. SolPrep provides all standard VDOE accommodations (TTS, dyslexia font, bionic reading, extended time/no timer, high contrast, reduced distractions) free at solprep.app/signup.
+
+---
+
+## Page: Blog Article — SOL Test Day: What to Expect and How to Prepare Your Child the Night Before (https://solprep.app/blog/sol-test-day-preparation)
+
+*Education · November 16, 2026 · 6 min read*
+
+The Virginia SOL testing window runs from late April through early June each school year. Schools schedule specific dates within that window; Math and Reading tests are typically on different days a week or more apart. Knowing the date early gives families time to build in final practice sessions without last-minute panic.
+
+Virginia SOL tests are taken on computers in a designated testing room. The format is almost entirely multiple choice — four options, one correct answer, 40–50 questions per test. Math tests are split into a calculator-inactive section and a calculator-active section. Reading tests are passage-based: students read a text and answer comprehension, vocabulary, and literary craft questions about it. Tests are timed — typically 60–80 minutes — with the countdown clock visible on screen. Students who finish early can review answers before submitting. Scratch paper is usually provided for math. Personal electronics are not permitted in the testing room.
+
+The night before the test, the most important thing is not to study. Cramming does not meaningfully raise scores and reliably increases anxiety. Content knowledge is essentially fixed by the night before — what parents can still influence is how rested and calm a child is. A short 10-minute practice session is fine if it is part of the normal routine, but the goal is to end the evening feeling settled. Laying out materials the night before removes one morning variable.
+
+On the morning of the test, breakfast matters: protein (eggs, peanut butter, Greek yogurt) sustains energy better than sugar. Arrive without rushing — getting to school flustered is one of the worst ways to start a timed test. Keep test talk minimal; a simple "you know this stuff — just do your best" is better than a motivational speech that reminds a child of the stakes. After the test, celebrate the effort rather than debriefing on content — kids can't accurately self-assess immediately afterward, and score reports arrive weeks later.
+
+For children with IEP or 504 accommodations, parents should contact the testing coordinator about two weeks before the spring window to confirm accommodations are set up in the testing system — extended time, text-to-speech, separate testing room, reduced distractions. A critical point: children should practice with their accommodations at home before test day. An accommodation that feels new on test day adds cognitive load rather than removing it. If a child doesn't pass, most grades offer retake opportunities in summer or early fall; the score report's reporting category breakdown identifies exactly which topics need work. Grade 3 Reading is the exception, where the Virginia Literacy Act creates a retention risk — but families have input and schools must consider all available evidence.
 
 ---
 
