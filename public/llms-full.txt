@@ -69,6 +69,10 @@ SolPrep's blog covers product, education, and engineering topics — how the pla
 
 ### Articles
 
+- **Make Winter Break Count: 5 Low-Key SOL Prep Ideas for the Holidays** (Education, November 23, 2026)
+  Five practical ways Virginia parents can use winter break for SOL prep: short daily sessions, real VDOE questions, targeting the weakest reporting category, building a nonfiction reading habit, and practicing with IEP/504 accommodations active.
+  URL: https://solprep.app/blog/sol-prep-winter-break
+
 - **SOL Test Day: What to Expect and How to Prepare Your Child the Night Before** (Education, November 16, 2026)
   A practical guide for Virginia parents on exactly what SOL test day looks like — computer-based format, 40–50 multiple-choice questions, calculator-inactive and calculator-active math sections, passage-based reading, 60–80 minute time limits — and what to do the night before and morning of.
   URL: https://solprep.app/blog/sol-test-day-preparation
@@ -509,6 +513,22 @@ The night before the test, the most important thing is not to study. Cramming do
 On the morning of the test, breakfast matters: protein (eggs, peanut butter, Greek yogurt) sustains energy better than sugar. Arrive without rushing — getting to school flustered is one of the worst ways to start a timed test. Keep test talk minimal; a simple "you know this stuff — just do your best" is better than a motivational speech that reminds a child of the stakes. After the test, celebrate the effort rather than debriefing on content — kids can't accurately self-assess immediately afterward, and score reports arrive weeks later.
 
 For children with IEP or 504 accommodations, parents should contact the testing coordinator about two weeks before the spring window to confirm accommodations are set up in the testing system — extended time, text-to-speech, separate testing room, reduced distractions. A critical point: children should practice with their accommodations at home before test day. An accommodation that feels new on test day adds cognitive load rather than removing it. If a child doesn't pass, most grades offer retake opportunities in summer or early fall; the score report's reporting category breakdown identifies exactly which topics need work. Grade 3 Reading is the exception, where the Virginia Literacy Act creates a retention risk — but families have input and schools must consider all available evidence.
+
+---
+
+## Page: Blog Article — Make Winter Break Count: 5 Low-Key SOL Prep Ideas for the Holidays (https://solprep.app/blog/sol-prep-winter-break)
+
+*Education · November 23, 2026 · 5 min read*
+
+Winter break is a rare 2-week window with no homework and no rushed mornings — and roughly 20 weeks before the Virginia SOL spring testing window opens in late April. The families who arrive at spring testing calm and prepared are almost always the ones who built short, consistent practice habits before January. This article gives Virginia parents five low-pressure ways to use the break for SOL prep without ruining it.
+
+The most important principle: keep sessions to 10 minutes. Research on spaced practice shows that short sessions distributed over time beat long sessions concentrated close to the test. Ten minutes every day for two weeks is 14 practice sessions — roughly equal to one full month of three-times-per-week school practice. Pick a consistent daily time and keep it short enough to end before anyone gets frustrated. The goal is to keep the material from going cold, not to cover everything.
+
+Practice should use real VDOE released questions, not generic review packets. Virginia SOL questions have a specific style — vocabulary, format, and multi-step reasoning — that generic workbooks don't replicate. Test format familiarity is a real, measurable factor in performance. SolPrep uses questions extracted directly from VDOE's public domain released tests. If a child's spring score report is available, the reporting category table (not the overall score) identifies the weakest topic area — that one category should be the focus of winter break practice, since targeted work there produces more growth than general review.
+
+Reading SOL performance correlates with how much a child reads outside of school. Winter break is a natural time to establish a reading routine. For grades 3–5, nonfiction is especially worth including since the SOL reading test at every grade has a nonfiction passage. For grades 6–8, reading two related articles and comparing them builds paired-passage comprehension, one of the consistently hardest skills on the upper-grade reading SOL.
+
+For children with IEP or 504 plans, practicing with accommodations active at home is essential. Text-to-speech, dyslexia font, extended time, high contrast — an accommodation that feels unfamiliar on test day adds cognitive load instead of removing it. Children should practice with the same accommodations they will use on the actual SOL, so the tools feel automatic, not new. SolPrep includes all standard VDOE accommodations set once per child from the parent dashboard.
 
 ---
 

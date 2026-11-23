@@ -12,6 +12,14 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: 'sol-prep-winter-break',
+    category: 'Education',
+    title: 'Make Winter Break Count: 5 Low-Key SOL Prep Ideas for the Holidays',
+    excerpt: 'Winter break is a rare 2-week window with no homework and no rushed mornings — and 20 weeks before spring SOL testing. Here are 5 low-key ways to use it for Virginia SOL prep that don\'t feel like school.',
+    date: 'November 23, 2026',
+    readTime: '5 min read',
+  },
+  {
     slug: 'sol-test-day-preparation',
     category: 'Education',
     title: 'SOL Test Day: What to Expect and How to Prepare Your Child the Night Before',
