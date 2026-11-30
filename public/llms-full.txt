@@ -69,6 +69,10 @@ SolPrep's blog covers product, education, and engineering topics — how the pla
 
 ### Articles
 
+- **Virginia Science SOL: What Parents Need to Know for Grades 3, 5, and 8** (Education, November 30, 2026)
+  Which grades take Science SOL tests (3, 5, and 8 only), what each test covers, how scoring works (0–600, passing at 400), the Grade 8 verified credit opportunity, how reading comprehension affects Science scores, and how to prepare at home by grade.
+  URL: https://solprep.app/blog/virginia-science-sol-guide
+
 - **Make Winter Break Count: 5 Low-Key SOL Prep Ideas for the Holidays** (Education, November 23, 2026)
   Five practical ways Virginia parents can use winter break for SOL prep: short daily sessions, real VDOE questions, targeting the weakest reporting category, building a nonfiction reading habit, and practicing with IEP/504 accommodations active.
   URL: https://solprep.app/blog/sol-prep-winter-break
@@ -529,6 +533,18 @@ Practice should use real VDOE released questions, not generic review packets. Vi
 Reading SOL performance correlates with how much a child reads outside of school. Winter break is a natural time to establish a reading routine. For grades 3–5, nonfiction is especially worth including since the SOL reading test at every grade has a nonfiction passage. For grades 6–8, reading two related articles and comparing them builds paired-passage comprehension, one of the consistently hardest skills on the upper-grade reading SOL.
 
 For children with IEP or 504 plans, practicing with accommodations active at home is essential. Text-to-speech, dyslexia font, extended time, high contrast — an accommodation that feels unfamiliar on test day adds cognitive load instead of removing it. Children should practice with the same accommodations they will use on the actual SOL, so the tools feel automatic, not new. SolPrep includes all standard VDOE accommodations set once per child from the parent dashboard.
+
+---
+
+## Page: Blog Article — Virginia Science SOL: What Parents Need to Know for Grades 3, 5, and 8 (https://solprep.app/blog/virginia-science-sol-guide)
+
+*Education · November 30, 2026 · 6 min read*
+
+The Virginia Science SOL is administered only at grades 3, 5, and 8 — unlike Math and Reading, which are tested every year from grades 3 through 8. The spring testing window is the same (late April through early June), with Science scheduled on a separate day. The Grade 8 Science SOL is an End-of-Course (EOC) test; students who score Pass/Advanced (500 or above) can earn one verified credit toward the high school diploma. All three Science tests use the same 0–600 scaled score and 400 passing threshold as other Virginia SOL tests: Did Not Pass (below 400), Pass/Proficient (400–499), Pass/Advanced (500+).
+
+Grade 3 Science draws on the K–3 sequence and covers four areas: life science (life cycles, food chains, habitats), physical science (properties of matter, simple machines, force and motion), earth science (weather, water cycle, rocks, Virginia natural resources), and scientific investigation (observations, tools, drawing conclusions). Questions emphasize vocabulary and classification rather than abstract reasoning. Grade 5 Science covers the full K–5 sequence at increased complexity — ecosystems and food webs, plant and animal adaptations, matter and its changes, electricity and magnetism, the solar system, plate tectonics, and experimental design. Grade 5 questions expect students to apply knowledge to new scenarios, not just recall definitions. Grade 8 Science (Physical Science) is the most comprehensive: matter, elements and compounds, physical and chemical changes, Newton's laws, energy, waves and the electromagnetic spectrum, and scientific investigation including data analysis and experimental design.
+
+Science SOL questions are scenario-based — students read a brief experimental setup, data table, or passage and answer questions about it. This means reading comprehension directly affects Science SOL performance, and students with text-to-speech or extended time accommodations should use them on Science practice just as they would on Reading practice. At-home preparation by grade: Grade 3 — build science vocabulary and observation skills through real-world examples; Grade 5 — practice data interpretation and applying concepts to new situations; Grade 8 — connect concepts to real-world applications and focus on explaining why, not just naming what. For all grades, practicing with active IEP/504 accommodations is essential so they feel automatic on test day.
 
 ---
 

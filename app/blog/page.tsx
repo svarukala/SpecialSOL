@@ -12,6 +12,14 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: 'virginia-science-sol-guide',
+    category: 'Education',
+    title: 'Virginia Science SOL: What Parents Need to Know for Grades 3, 5, and 8',
+    excerpt: 'Science SOL tests only appear at grades 3, 5, and 8 — but when they do, they count. This guide covers what each test covers, how scoring works (including the Grade 8 verified credit), and how to help your child prepare.',
+    date: 'November 30, 2026',
+    readTime: '6 min read',
+  },
+  {
     slug: 'sol-prep-winter-break',
     category: 'Education',
     title: 'Make Winter Break Count: 5 Low-Key SOL Prep Ideas for the Holidays',
