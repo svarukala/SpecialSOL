@@ -12,6 +12,14 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: 'sol-retest-what-happens',
+    category: 'Education',
+    title: "What Happens If Your Child Doesn't Pass the SOL? Virginia's Retest Policy Explained",
+    excerpt: "A plain-language guide to Virginia SOL retake opportunities — when retests happen, what triggers remediation, the Grade 3 Reading retention gate, how to read the score report to target weak topics, and how to make the most of the time between attempts.",
+    date: 'December 7, 2026',
+    readTime: '6 min read',
+  },
+  {
     slug: 'virginia-science-sol-guide',
     category: 'Education',
     title: 'Virginia Science SOL: What Parents Need to Know for Grades 3, 5, and 8',
