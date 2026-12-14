@@ -69,6 +69,10 @@ SolPrep's blog covers product, education, and engineering topics — how the pla
 
 ### Articles
 
+- **My Child Has Good Grades but Failed the SOL: What's Going On?** (Education, December 14, 2026)
+  Why classroom grades and SOL scores measure different things, how the multiple-choice format creates a performance gap even for students who know the content, how reading comprehension affects math scores, common weak spots by grade, how to read the reporting category breakdown to find the specific gap, and how targeted practice with real VDOE questions closes it.
+  URL: https://solprep.app/blog/good-grades-failing-sol
+
 - **What Happens If Your Child Doesn't Pass the SOL? Virginia's Retest Policy Explained** (Education, December 7, 2026)
   Virginia SOL retake schedule (spring, summer, fall windows), what a non-passing score triggers in terms of mandatory remediation, the Grade 3 Reading retention gate under the Virginia Literacy Act, what non-passing means for grades 4–8, how to read the reporting category breakdown to target weak topics, how to structure practice between attempts, and accommodation verification for retakes.
   URL: https://solprep.app/blog/sol-retest-what-happens
@@ -565,6 +569,22 @@ Grade 3 Reading stands apart from every other grade. The Virginia Literacy Act (
 For grades 4–8, not passing does not automatically trigger retention — promotion decisions weigh the full picture of a student's performance. However, topic gaps flagged by the SOL result compound in subsequent grades, so the retake is worth preparing for seriously. For 8th-grade EOC tests, scoring Pass/Advanced (500+) on a retake still earns a verified credit toward the high school diploma.
 
 The score report's reporting category breakdown is the most diagnostic resource available. It shows correct/total ratios by topic area — identifying specifically where a student lost points. Targeted practice on the one or two weak categories, in short daily sessions rather than long cramming sessions, produces the most score improvement per hour. Accommodations must be verified with the school testing coordinator before each retake and practiced at home so they feel automatic on test day.
+
+---
+
+## Page: Blog Article — My Child Has Good Grades but Failed the SOL: What's Going On? (https://solprep.app/blog/good-grades-failing-sol)
+
+*Education · December 14, 2026 · 5 min read*
+
+When a Virginia student earns As and Bs in class but scores below 400 on the SOL, it feels like a contradiction. The explanation is that classroom grades and SOL scores measure overlapping but meaningfully different things. Classroom grades combine homework completion, participation, project quality, and performance across the entire year — averaging across topics including ones where a student has gaps. The SOL is a single-sitting snapshot of standards mastery in a multiple-choice format, with no averaging, no partial credit, and a countdown timer. A child can carry a solid grade average with a meaningful gap in one reporting category, and that gap becomes visible in spring.
+
+The format gap is a real factor. Virginia SOL tests are almost entirely multiple choice — 40–50 questions, four options, one correct answer, distractors designed to reflect common mistakes. Students who primarily encounter written responses, worksheets, and fill-in-the-blank work in class are simply less practiced with this format. Test format familiarity reduces the cognitive overhead of the question itself, freeing working memory for content knowledge. Children who have practiced with actual VDOE questions — not generic workbooks — are noticeably more comfortable on test day.
+
+Reading comprehension affects every subject. Virginia SOL math tests are almost entirely word problems, and by grades 5–8, multi-step scenarios require careful reading before any math happens. A student who can compute correctly on a worksheet may struggle on the SOL when the same concept is wrapped in a paragraph. This is especially important for students with IEP or 504 plans: if text-to-speech is in a child's plan for class, they should practice for the SOL with that accommodation active — not just have it on paper.
+
+The reporting category breakdown on the score report is the most diagnostic tool available to families. The overall scaled score (0–600, passing at 400) tells you whether a child passed but not why. The reporting category table shows correct/total ratios by topic area — identifying specifically which standards are weak. A 3/9 in one category is a targeted problem that focused practice can address. Most parents never look past the overall number; the category breakdown is where the actionable information lives.
+
+Targeted practice with real VDOE questions in the weak categories, in short daily sessions (10–15 minutes, 4–5 times per week) starting in December or January, gives families 20–25 weeks before the spring testing window — enough time for spaced practice to compound. SolPrep provides free access to 3,700+ VDOE-sourced questions organized by grade, subject, and reporting category, with all standard IEP/504 accommodations built in.
 
 ---
 

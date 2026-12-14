@@ -12,6 +12,14 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: 'good-grades-failing-sol',
+    category: 'Education',
+    title: "My Child Has Good Grades but Failed the SOL: What's Going On?",
+    excerpt: "A Virginia parent's guide to understanding why strong classroom grades don't always predict SOL scores — what causes the gap, how to find it in the reporting category breakdown, and what targeted practice actually closes it.",
+    date: 'December 14, 2026',
+    readTime: '5 min read',
+  },
+  {
     slug: 'sol-retest-what-happens',
     category: 'Education',
     title: "What Happens If Your Child Doesn't Pass the SOL? Virginia's Retest Policy Explained",

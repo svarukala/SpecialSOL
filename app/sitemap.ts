@@ -160,6 +160,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${SITE_URL}/blog/good-grades-failing-sol`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.8,
+    },
+    {
       url: `${SITE_URL}/blog/accommodations-for-special-needs-students`,
       lastModified: new Date('2026-04-10'),
       changeFrequency: 'yearly',
