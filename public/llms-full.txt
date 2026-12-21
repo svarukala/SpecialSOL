@@ -69,6 +69,10 @@ SolPrep's blog covers product, education, and engineering topics — how the pla
 
 ### Articles
 
+- **A Month-by-Month SOL Prep Plan: From January to Test Day** (Education, December 21, 2026)
+  A month-by-month plan for Virginia SOL prep: baseline over winter break, building a 10–15 minute habit in January, targeting weak reporting categories in February, practicing the real test format in March, easing into the spring window in April, and test-week and post-score guidance.
+  URL: https://solprep.app/blog/sol-prep-timeline-january-to-spring
+
 - **My Child Has Good Grades but Failed the SOL: What's Going On?** (Education, December 14, 2026)
   Why classroom grades and SOL scores measure different things, how the multiple-choice format creates a performance gap even for students who know the content, how reading comprehension affects math scores, common weak spots by grade, how to read the reporting category breakdown to find the specific gap, and how targeted practice with real VDOE questions closes it.
   URL: https://solprep.app/blog/good-grades-failing-sol
@@ -585,6 +589,22 @@ Reading comprehension affects every subject. Virginia SOL math tests are almost 
 The reporting category breakdown on the score report is the most diagnostic tool available to families. The overall scaled score (0–600, passing at 400) tells you whether a child passed but not why. The reporting category table shows correct/total ratios by topic area — identifying specifically which standards are weak. A 3/9 in one category is a targeted problem that focused practice can address. Most parents never look past the overall number; the category breakdown is where the actionable information lives.
 
 Targeted practice with real VDOE questions in the weak categories, in short daily sessions (10–15 minutes, 4–5 times per week) starting in December or January, gives families 20–25 weeks before the spring testing window — enough time for spaced practice to compound. SolPrep provides free access to 3,700+ VDOE-sourced questions organized by grade, subject, and reporting category, with all standard IEP/504 accommodations built in.
+
+---
+
+## Page: Blog Article — A Month-by-Month SOL Prep Plan: From January to Test Day (https://solprep.app/blog/sol-prep-timeline-january-to-spring)
+
+*Education · December 21, 2026 · 5 min read*
+
+This article gives Virginia parents a realistic month-by-month plan for SOL preparation. Virginia spring SOL testing runs from late April into June, so a family starting in January has roughly 15 to 20 weeks. The article argues that short sessions spread over many weeks beat cramming, especially for children who learn differently, because stress hurts careful reading.
+
+Before January, parents set a baseline with one relaxed practice session per subject and review last year's score report. SOL scaled scores run 0–600; 400 is passing, 400–499 is Pass/Proficient, and 500+ is Pass/Advanced. The reporting category table shows correct and total questions by topic and identifies where to focus.
+
+January is about building the habit: 10–15 minutes, four or five days a week, with the child's IEP or 504 accommodations (text-to-speech, extended time, dyslexia font, high contrast) turned on from the start. February targets weak categories, starting at an easier tier when a concept is below grade level; the article notes that math word problems can be a reading problem in disguise. March uses real released VDOE questions, test-taking strategies, and a couple of longer practice sessions to build stamina.
+
+April slows the pace, confirms that accommodations are scheduled for test day, and relies on format familiarity to reduce anxiety. In test week, parents stop new material, protect sleep and breakfast, and keep the message low-stakes. After scores arrive, families read the report together; Virginia offers additional opportunities and remediation for students who do not pass.
+
+SolPrep is free, includes real VDOE released questions, three adaptive tiers, and built-in IEP/504 accommodations. Sign up at https://solprep.app/signup.
 
 ---
 

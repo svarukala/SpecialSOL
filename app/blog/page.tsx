@@ -12,6 +12,14 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: 'sol-prep-timeline-january-to-spring',
+    category: 'Education',
+    title: 'A Month-by-Month SOL Prep Plan: From January to Test Day',
+    excerpt: 'A calm month-by-month plan for Virginia SOL prep: set a baseline over winter break, build a short daily habit in January, target weak topics in February, practice the real format in March, and ease into the spring testing window.',
+    date: 'December 21, 2026',
+    readTime: '5 min read',
+  },
+  {
     slug: 'good-grades-failing-sol',
     category: 'Education',
     title: "My Child Has Good Grades but Failed the SOL: What's Going On?",
