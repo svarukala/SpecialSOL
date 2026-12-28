@@ -12,6 +12,14 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: 'sol-technology-enhanced-questions',
+    category: 'Education',
+    title: 'Beyond Multiple Choice: What Technology-Enhanced SOL Questions Look Like',
+    excerpt: 'Virginia SOL tests are taken on a computer, and not every question is a simple pick-one answer. Here are the question formats your child may see, why they trip kids up, and how to practice them at home.',
+    date: 'December 28, 2026',
+    readTime: '5 min read',
+  },
+  {
     slug: 'sol-prep-timeline-january-to-spring',
     category: 'Education',
     title: 'A Month-by-Month SOL Prep Plan: From January to Test Day',

@@ -69,6 +69,10 @@ SolPrep's blog covers product, education, and engineering topics — how the pla
 
 ### Articles
 
+- **Beyond Multiple Choice: What Technology-Enhanced SOL Questions Look Like** (Education, December 28, 2026)
+  The question formats on Virginia's computer-based SOL tests, why they trip kids up, and how to practice them at home with real VDOE released questions.
+  URL: https://solprep.app/blog/sol-technology-enhanced-questions
+
 - **A Month-by-Month SOL Prep Plan: From January to Test Day** (Education, December 21, 2026)
   A month-by-month plan for Virginia SOL prep: baseline over winter break, building a 10–15 minute habit in January, targeting weak reporting categories in February, practicing the real test format in March, easing into the spring window in April, and test-week and post-score guidance.
   URL: https://solprep.app/blog/sol-prep-timeline-january-to-spring
@@ -605,6 +609,20 @@ January is about building the habit: 10–15 minutes, four or five days a week, 
 April slows the pace, confirms that accommodations are scheduled for test day, and relies on format familiarity to reduce anxiety. In test week, parents stop new material, protect sleep and breakfast, and keep the message low-stakes. After scores arrive, families read the report together; Virginia offers additional opportunities and remediation for students who do not pass.
 
 SolPrep is free, includes real VDOE released questions, three adaptive tiers, and built-in IEP/504 accommodations. Sign up at https://solprep.app/signup.
+
+---
+
+## Page: Blog Article — Beyond Multiple Choice: What Technology-Enhanced SOL Questions Look Like (https://solprep.app/blog/sol-technology-enhanced-questions)
+
+*Education · December 28, 2026 · 5 min read*
+
+Virginia SOL tests are taken on a computer, and not every question is a simple pick-one multiple-choice item. VDOE calls the other formats technology-enhanced items. They test the same standards as regular questions but let students respond differently: selecting multiple answers, typing a number or short answer, dragging items into categories or sequences, or clicking a hot spot on a graph, picture, or passage.
+
+The most common problem is directions, not knowledge. A child may select only one answer on a multiple-select question, or leave an item undragged. The interface can also be a hurdle, since dragging with a trackpad is awkward for many kids. The article recommends a "read the direction twice" habit: once for meaning and once for how many answers are needed and whether to select, drag, or type.
+
+Parents can help by letting children practice on a laptop with a mouse or trackpad, using short low-stakes sessions of 10–15 minutes, and practicing with real VDOE released questions so the wording of directions is familiar. Families of students with an IEP or 504 plan should confirm with the school how accommodations such as read-aloud, extended time, and breaks apply on a computer-based test, and practice at home with the same supports.
+
+Most SOL questions are still standard multiple choice, and spring testing runs from late April into June, so there is time. SolPrep is free, includes real VDOE released questions, three adaptive tiers, and built-in IEP/504 accommodations. Sign up at https://solprep.app/signup.
 
 ---
 
