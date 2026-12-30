@@ -45,6 +45,7 @@ Items are grouped by area. Add new items at the bottom of the relevant section.
 | # | Item | Notes |
 |---|------|-------|
 | PS-1 | Image support for questions | Show a simple image alongside a question when relevant (e.g. geometry shapes, fraction diagrams, reading passages with illustrations). Needs: `image_url` or `image_data` field on the `questions` table, image rendering in the practice session UI, and generation pipeline support (either AI-generated SVGs or a curated asset library). |
+| PS-2 | Restore 63 questions hidden for missing figures | Questions from released VDOE tests that refer to a figure that was never imported (clocks, rulers, tables, labeled prisms/triangles, scatterplots). They were set to `needs_image = true` on 2026-12-30 after child feedback. To restore one, add its `image_svg` and set `needs_image = false`. Full list, audit method and undo SQL: `docs/audits/2026-12-30-questions-missing-figures.md`. Also: make the importer flag text references to a figure, and fix the grade tags that don't match the source test. |
 
 ---
 
