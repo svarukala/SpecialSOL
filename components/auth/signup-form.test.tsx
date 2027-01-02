@@ -20,7 +20,7 @@ describe('SignupForm', () => {
     render(<SignupForm />)
     expect(screen.getByLabelText(/email/i)).toBeInTheDocument()
     expect(screen.getAllByLabelText(/password/i).length).toBeGreaterThan(0)
-    expect(screen.getByRole('button', { name: /sign up/i })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /^sign up$/i })).toBeInTheDocument()
   })
 
   it('validates that password and confirm password fields exist', () => {

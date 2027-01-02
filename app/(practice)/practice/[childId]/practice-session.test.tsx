@@ -17,7 +17,12 @@ vi.mock('@/lib/tts/factory', () => ({
 vi.mock('@/lib/audio/web-audio', () => ({
   playCorrectChime: vi.fn(),
   playFanfare: vi.fn(),
+  playPerfectFanfare: vi.fn(),
+  playGentleChime: vi.fn(),
 }))
+
+// Confetti draws on a real canvas, which jsdom doesn't provide.
+vi.mock('canvas-confetti', () => ({ default: vi.fn() }))
 
 // Deterministic shuffle: sort(() => 0) keeps original order
 vi.spyOn(Math, 'random').mockReturnValue(0)
@@ -59,6 +64,12 @@ const defaultProps = {
   availableSubjects: ['math' as const, 'reading' as const],
   parentSettings: {},
   dashboardHref: '/dashboard',
+}
+
+// The timer only shows when extended time is off (it is on by default).
+const timedProps = {
+  ...defaultProps,
+  child: { ...defaultProps.child, accommodations: { extended_time: false } },
 }
 
 function setupFetch({ scorePercent = 80 } = {}) {
@@ -176,14 +187,14 @@ describe('PracticeSession', () => {
   // ── Timer behaviour ──────────────────────────────────────────────────────────
 
   it('shows the timer in test mode', async () => {
-    render(<PracticeSession {...defaultProps} />)
+    render(<PracticeSession {...timedProps} />)
     await pickAndStart('test')
     expect(screen.getByRole('timer')).toBeInTheDocument()
     expect(screen.getByText(/time remaining/i)).toBeInTheDocument()
   })
 
   it('does NOT show the timer in practice mode', async () => {
-    render(<PracticeSession {...defaultProps} />)
+    render(<PracticeSession {...timedProps} />)
     await pickAndStart('practice')
     expect(screen.queryByRole('timer')).not.toBeInTheDocument()
   })
@@ -201,7 +212,7 @@ describe('PracticeSession', () => {
   it('timer resets between questions (new timer key per question)', async () => {
     // Verifies that each question gets its own QuestionTimer instance by checking
     // that the timer element is still present after advancing to Q2 in test mode.
-    render(<PracticeSession {...defaultProps} />)
+    render(<PracticeSession {...timedProps} />)
     await pickAndStart('test')
     expect(screen.getByRole('timer')).toBeInTheDocument()
 

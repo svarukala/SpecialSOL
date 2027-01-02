@@ -28,7 +28,7 @@ describe('GET /api/questions — dominant language level derivation', () => {
     const req = new NextRequest('http://localhost/api/questions?grade=3&subject=math&childId=child-1')
     await GET(req)
     expect(getQuestionsForSession).toHaveBeenCalledWith(
-      expect.anything(), 3, 'math', expect.any(Number), expect.any(Array), 'foundational'
+      expect.anything(), 3, 'math', expect.any(Number), expect.any(Array), 'foundational', 'all'
     )
   })
 
@@ -41,7 +41,7 @@ describe('GET /api/questions — dominant language level derivation', () => {
     const req = new NextRequest('http://localhost/api/questions?grade=3&subject=math&childId=child-1')
     await GET(req)
     expect(getQuestionsForSession).toHaveBeenCalledWith(
-      expect.anything(), 3, 'math', expect.any(Number), expect.any(Array), 'standard'
+      expect.anything(), 3, 'math', expect.any(Number), expect.any(Array), 'standard', 'all'
     )
   })
 
@@ -50,7 +50,17 @@ describe('GET /api/questions — dominant language level derivation', () => {
     const req = new NextRequest('http://localhost/api/questions?grade=3&subject=math&childId=child-1')
     await GET(req)
     expect(getQuestionsForSession).toHaveBeenCalledWith(
-      expect.anything(), 3, 'math', expect.any(Number), expect.any(Array), 'simplified'
+      expect.anything(), 3, 'math', expect.any(Number), expect.any(Array), 'simplified', 'all'
+    )
+  })
+})
+
+describe('GET /api/questions — source filter', () => {
+  it('passes the requested question source through', async () => {
+    const req = new NextRequest('http://localhost/api/questions?grade=3&subject=math&source=doe_released')
+    await GET(req)
+    expect(getQuestionsForSession).toHaveBeenCalledWith(
+      expect.anything(), 3, 'math', expect.any(Number), expect.any(Array), 'simplified', 'doe_released'
     )
   })
 })

@@ -7,7 +7,8 @@ describe('AccommodationSettingsForm', () => {
   it('renders all accommodation toggles', () => {
     render(<AccommodationSettingsForm value={DEFAULT_ACCOMMODATIONS} onChange={vi.fn()} />)
     expect(screen.getByText(/read aloud/i)).toBeInTheDocument()
-    expect(screen.getByText(/simplified language/i)).toBeInTheDocument()
+    expect(screen.getByText(/bionic reading/i)).toBeInTheDocument()
+    expect(screen.getByText(/positive reinforcement/i)).toBeInTheDocument()
     expect(screen.getByText(/high contrast/i)).toBeInTheDocument()
     expect(screen.getByText(/large text/i)).toBeInTheDocument()
     expect(screen.getByText(/dyslexia/i)).toBeInTheDocument()

@@ -33,8 +33,8 @@ describe('Scratchpad', () => {
 
   it('eraser button becomes active when clicked', () => {
     render(<Scratchpad questionId="q1" onClose={vi.fn()} />)
-    fireEvent.click(screen.getByLabelText('Eraser tool'))
-    expect(screen.getByLabelText('Eraser tool')).toHaveAttribute('data-active', 'true')
+    fireEvent.click(screen.getByLabelText('Erase tool'))
+    expect(screen.getByLabelText('Erase tool')).toHaveAttribute('data-active', 'true')
     expect(screen.getByLabelText('Pen tool')).toHaveAttribute('data-active', 'false')
   })
 })
