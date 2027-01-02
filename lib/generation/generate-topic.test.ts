@@ -53,6 +53,28 @@ describe('generateTopic', () => {
     expect(result).toHaveLength(1)
   })
 
+  it('drops questions that fail the quality checks', async () => {
+    const wrongKey = {
+      ...mockQuestion,
+      question_text: '56 ÷ 7 =',
+      choices: [
+        { id: 'a', text: '6', is_correct: true },
+        { id: 'b', text: '7', is_correct: false },
+        { id: 'c', text: '8', is_correct: false },
+        { id: 'd', text: '9', is_correct: false },
+      ],
+    }
+    mockCreate.mockResolvedValueOnce({
+      content: [{ type: 'text', text: JSON.stringify([mockQuestion, wrongKey]) }],
+    })
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const result = await generateTopic(3, 'math', mockTopic)
+    expect(result).toHaveLength(1)
+    expect(result[0].question_text).toBe('What fraction?')
+    expect(warn).toHaveBeenCalledWith(expect.stringContaining('wrong-key'))
+    warn.mockRestore()
+  })
+
   it('throws when the API returns invalid JSON', async () => {
     mockCreate.mockResolvedValueOnce({
       content: [{ type: 'text', text: 'not json at all' }],

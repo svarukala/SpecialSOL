@@ -2,6 +2,7 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { type SolTopic, type Subject } from '@/lib/curriculum/sol-curriculum'
 import { validateQuestionBatch, type GeneratedQuestion } from '@/lib/generation/question-schema'
+import { findQuestionIssues } from '@/lib/questions/quality-checks'
 
 // Grade band helpers
 function isMiddleSchool(grade: number): boolean { return grade >= 6 }
@@ -296,5 +297,17 @@ export async function generateTopic(
     throw new Error(`Failed to parse JSON from model response: ${jsonText.slice(0, 200)}`)
   }
 
-  return validateQuestionBatch(parsed)
+  // Drop questions a student couldn't answer correctly (bad key, duplicate choices,
+  // answer shown in the image, references to missing content). Warnings are logged only.
+  return validateQuestionBatch(parsed).filter((q) => {
+    const issues = findQuestionIssues(q)
+    const errors = issues.filter((i) => i.severity === 'error')
+    if (issues.length) {
+      console.warn(
+        `[generateTopic] ${errors.length ? 'dropped' : 'kept'} "${q.question_text.slice(0, 60)}": ` +
+          issues.map((i) => `${i.code} (${i.message})`).join('; '),
+      )
+    }
+    return errors.length === 0
+  })
 }
