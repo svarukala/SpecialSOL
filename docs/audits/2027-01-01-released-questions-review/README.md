@@ -53,6 +53,7 @@ A question was hidden when it couldn't be fixed without the original test page. 
 
 - `question-changes.json`: all 290 question decisions. Each has `id`, `action` (fix/hide), `reason`, source test, `fields`, and the full `before` and `after` values of every changed field.
 - `passage-changes.json`: the 105 passage changes. Each has the original text (`before`), its md5, the title added (if any), how many paragraphs were numbered, and the affected question ids.
+- `followup-changes.json`: the 7 follow-up fixes from 2027-01-02 (see below), same `before`/`after` layout.
 
 ## How it was applied
 
@@ -69,6 +70,31 @@ All updates were guarded: a row was only changed if `md5(question_text)` still m
 - This was a careful read by one reviewer, not a comparison against the original PDFs. Questions whose original figures or passages were never imported were hidden rather than reconstructed.
 - Some redrawn images are simplified. They show what the question needs, not the original artwork.
 - Passage numbering assumes each `\n\n` block is one paragraph, and for some passages only a chosen range of blocks was numbered. The original test's numbering may differ slightly in places.
+
+## Follow-up (2027-01-02)
+
+**Checked in the app.** 55 changed questions were rendered with the real `QuestionCard` and answer inputs and screenshotted: all 24 redrawn images, the ordering and fill-in-blank conversions, the text tables, and the titled and numbered passages. Findings:
+
+- Images with a fixed `width` (25 released questions) spilled out of the 360px image box. `QuestionCard` now scales the SVG to fit (`[&_svg]:max-w-full [&_svg]:h-auto`).
+- Five redrawn images needed touch-ups, and the new automatic checks (below) found two more problems. All 7 were fixed with the same guarded updates; before/after values are in `followup-changes.json`.
+
+| ID | Fix |
+|---|---|
+| 7e19cd56 | Box covered the axis labels, hiding "60" (the answer). Moved the axis below the box. |
+| 5b14d8ad | Red dots and A–D letters beside the graphs didn't match the F–J choices. Removed them. |
+| 2774abc3 | "SPEED · TIME · PLACE" ran past its box. Smaller text. |
+| aac3a5bb | Image repeated the question as a title. Removed it. |
+| e7db5bb4 | Table had an empty third column. Removed it. |
+| 04d0a502 | Two choices were both "5 groups of 4 pencils" (one right, one wrong). Replaced with "4 groups of 5 pencils" and "2 groups of 10 pencils". |
+| 37f30851 | Asked why a title "is in italics" when the app shows no italics. Reworded to "In print, the title … is written in italics because it is —". |
+
+**Automatic checks.** `lib/questions/quality-checks.ts` catches the kinds of problems found in this review: answer-key errors (0 or 2+ correct, duplicate choices, bad ordering positions, fill-in-blank blanks that don't match), wrong keys on simple arithmetic, images with check marks or "correct" labels, references to a picture, passage, paragraph number or formatting the student can't see, bracketed placeholders, and choices that describe pictures. AI-generated questions with an `error` are now dropped in `generateTopic`.
+
+Against this data: on the original versions of the 290 questions changed here it flags 59, and on the 312 questions that were already hidden it flags 50. Most fixes in this review were judgment calls, such as a wrong answer to a reading question, that no rule can catch. On served released questions it now flags only real items: the two fixed above, plus three it is right to warn about:
+
+- 1e2b2238 mentions a plane "shown below" that isn't shown (it can still be answered);
+- 63bda8a6 and 9f46b988 share a passage with a bracketed park-duties chart (the questions don't depend on it);
+- 37f30851 still mentions italics.
 
 ## All changes
 
